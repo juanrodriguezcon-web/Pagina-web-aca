@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Regístrate en CyberGlow Lab para unirte a la revolución del BeautyTech y generar tu Beauty ID personalizado de inteligencia artificial.">
+  <title>Contacto | CyberGlow Lab - Obtén tu Beauty ID Inteligente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabecera de navegación -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="headerLogo">
+        CyberGlow Lab<span class="logo-dot"></span>
+      </a>
+      
+      <div class="menu-toggle" id="mobileMenuToggle" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link" id="navLinkInicio">Inicio</a></li>
+        <li><a href="servicios.html" class="nav-link" id="navLinkServicios">Servicios</a></li>
+        <li><a href="galeria.html" class="nav-link" id="navLinkGaleria">Galería</a></li>
+        <li><a href="blog.html" class="nav-link" id="navLinkBlog">Blog</a></li>
+        <li><a href="contacto.html" class="nav-link active" id="navLinkContacto">Contacto</a></li>
+        <li><a href="contacto.html" class="cta-nav" id="navCtaBtn">Comenzar Escaneo</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <div class="contact-wrapper">
+        
+        <!-- Info de contacto / Invitación -->
+        <div class="contact-info-panel reveal" id="infoPanel">
+          <span class="section-tag" id="contactTag">Únete a Nosotros</span>
+          <h2 id="contactTitle">Únete a la revolución del BeautyTech</h2>
+          <p id="contactDesc">
+            Registra tu perfil y obtén tu Beauty ID exclusivo cifrado por IA. Conéctate con nuestra red inteligente para recibir fórmulas personalizadas, análisis periódicos de tu barrera cutánea y acceso exclusivo a nuestros lanzamientos IoT.
+          </p>
+
+          <div class="contact-meta-info" id="metaInfoBlock">
+            <div class="contact-meta-item" id="metaItemEmail">
+              <div class="meta-icon">&#9993;</div>
+              <div class="meta-details">
+                <span class="meta-label">Email</span>
+                <span class="meta-val">lab@cyberglow.com</span>
+              </div>
+            </div>
+            
+            <div class="contact-meta-item" id="metaItemLocation">
+              <div class="meta-icon">&#9873;</div>
+              <div class="meta-details">
+                <span class="meta-label">Sede Central</span>
+                <span class="meta-val">Distrito de Innovación Digital</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario o ID Generada -->
+        <div class="reveal" id="formWrapper">
+          <div class="glass-card" id="formCard">
+            <form id="beautyForm" class="contact-form" novalidate>
+              <div class="form-group" id="groupName">
+                <label for="inputName">Nombre Completo</label>
+                <input type="text" id="inputName" class="form-input" placeholder="Ej. Valeria Silva" required>
+                <span class="form-error" id="errorName">Por favor, introduce tu nombre.</span>
+              </div>
+
+              <div class="form-group" id="groupEmail">
+                <label for="inputEmail">Correo Electrónico</label>
+                <input type="email" id="inputEmail" class="form-input" placeholder="Ej. valeria@ejemplo.com" required>
+                <span class="form-error" id="errorEmail">Por favor, introduce un correo electrónico válido.</span>
+              </div>
+
+              <div class="form-group" id="groupSkin">
+                <label for="selectSkin">Tipo de Piel</label>
+                <div class="select-wrapper">
+                  <select id="selectSkin" class="form-input form-select" required>
+                    <option value="" disabled selected>Selecciona tu tipo de piel</option>
+                    <option value="Seca">Seca</option>
+                    <option value="Mixta">Mixta</option>
+                    <option value="Grasa">Grasa</option>
+                    <option value="Sensible">Sensible</option>
+                  </select>
+                </div>
+                <span class="form-error" id="errorSkin">Por favor, selecciona tu tipo de piel.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="justify-content: center; margin-top: 1rem;" id="submitBtn">
+                Generar mi Beauty ID
+              </button>
+            </form>
+          </div>
+
+          <!-- Credencial Digital del Perfil (Se muestra mediante JS) -->
+          <div class="id-container" id="idCardContainer">
+            <div class="id-card" id="beautyIdCard">
+              <div class="id-card-header">
+                <div class="id-brand">CyberGlow Lab<span class="id-logo-dot"></span></div>
+                <div class="id-class" id="idCardClass">BEAUTY-TECH ID</div>
+              </div>
+              
+              <div class="id-card-body">
+                <div class="id-avatar" id="idCardAvatar">CG</div>
+                <div class="id-info">
+                  <div class="id-name" id="idCardName">Valeria Silva</div>
+                  <div class="id-email" id="idCardEmail">valeria@ejemplo.com</div>
+                </div>
+              </div>
+
+              <div class="id-details-grid">
+                <div class="id-detail-item">
+                  <span class="id-detail-label">Tipo de Piel</span>
+                  <span class="id-detail-val" id="idCardSkin">Mixta</span>
+                </div>
+                <div class="id-detail-item">
+                  <span class="id-detail-label">Fórmula Sugerida</span>
+                  <span class="id-detail-val" id="idCardFormula">A-901 BioGlow</span>
+                </div>
+                <div class="id-detail-item">
+                  <span class="id-detail-label">ID Registro</span>
+                  <span class="id-detail-val" id="idCardRegNum">#CG-48903</span>
+                </div>
+                <div class="id-detail-item">
+                  <span class="id-detail-label">Emisión</span>
+                  <span class="id-detail-val" id="idCardDate">04.07.2026</span>
+                </div>
+              </div>
+
+              <div class="id-barcode-container">
+                <div class="id-barcode"></div>
+                <div class="id-code-num" id="idCardBarcodeText">CYBERGLOW-8493-2026</div>
+              </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem;">
+              <button class="btn btn-secondary" id="registerAnotherBtn">Registrar otro perfil</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          CyberGlow Lab<span class="logo-dot"></span>
+        </a>
+        <p>La unión perfecta entre ciencia molecular, algoritmos de vanguardia y ética vegana.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explorar</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul class="footer-links">
+          <li><a href="#">Términos de Servicio</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="#">Política de Cookies</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Siguenos</h4>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+          <a href="#" class="social-icon" aria-label="Twitter">X</a>
+          <a href="#" class="social-icon" aria-label="TikTok">TT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 CyberGlow Lab. Todos los derechos reservados. Diseñado bajo la rúbrica BeautyTech.
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="contacto.js"></script>
+</body>
+</html>
